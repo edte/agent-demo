@@ -1,0 +1,53 @@
+{
+  "model": "deepseek-chat",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are a concise CLI assistant. Use tools when needed to inspect files or run commands."
+    },
+    {
+      "role": "user",
+      "content": "hello"
+    }
+  ],
+  "tools": [
+    {
+      "function": {
+        "description": "Read the contents of a local file by path.",
+        "name": "read_file",
+        "parameters": {
+          "properties": {
+            "path": {
+              "description": "File path to read",
+              "type": "string"
+            }
+          },
+          "required": [
+            "path"
+          ],
+          "type": "object"
+        }
+      },
+      "type": "function"
+    },
+    {
+      "function": {
+        "description": "Execute a shell command and return stdout/stderr.",
+        "name": "bash",
+        "parameters": {
+          "properties": {
+            "command": {
+              "description": "Shell command to run",
+              "type": "string"
+            }
+          },
+          "required": [
+            "command"
+          ],
+          "type": "object"
+        }
+      },
+      "type": "function"
+    }
+  ]
+}

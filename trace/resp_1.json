@@ -1,0 +1,28 @@
+{
+  "id": "cabbbbe7-8ce1-44c9-a005-d7edcc03d482",
+  "object": "chat.completion",
+  "created": 1797174876,
+  "model": "deepseek-flash",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "Hello! How can I help you today?"
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 352,
+    "completion_tokens": 9,
+    "total_tokens": 361,
+    "prompt_tokens_details": {
+      "cached_tokens": 128
+    },
+    "prompt_cache_hit_tokens": 128,
+    "prompt_cache_miss_tokens": 224
+  },
+  "system_fingerprint": "bc19ba97cbe016479903222bb1578db6"
+}
